@@ -1,0 +1,35 @@
+# Credentials — never commit
+.env
+*.env
+
+# IDE config
+.claude/
+.vscode/
+.kiro/
+.watchfilesignore
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Model artifacts
+checkpoints/
+*.pt
+*.onnx
+*.torchscript.pt
+
+# Data
+isl_landmarks/
+*.npz
+*.mp4
+
+# Logs
+*.log
+logs/
+
+# macOS
+.DS_Store
