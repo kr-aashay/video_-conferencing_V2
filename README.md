@@ -1,4 +1,4 @@
-# Aashay's Sign Lang — Sign Language Video Conferencing
+# Sign Lang — Sign Language Video Conferencing
 
 A real-time sign language video conferencing system where a signer performs hand gestures on camera and captions are automatically generated and displayed for all participants in the call — like live subtitles, but for sign language.
 
